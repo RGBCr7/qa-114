@@ -5,7 +5,7 @@ MIN_LEN =9
 MAX_LEN = MIN_LEN + 4
 
 
-def parking_fee(hours):
+def parking_fee_114(hours):
     if hours<= FREE_HOURS:
         return 0
     fee = RATE * (hours - FREE_HOURS)
@@ -14,10 +14,10 @@ def parking_fee(hours):
     return fee
 
 
-def is_valid_code(code):
+def is_valid_code_114(code):
     if len(code) < MIN_LEN:
         return False
-    if len(code) < MAX_LEN:
+    if len(code) > MAX_LEN:
         return False
     if " " in code:
         return False
