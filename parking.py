@@ -6,6 +6,7 @@ MAX_LEN = MIN_LEN + 4
 
 
 def parking_fee_114(hours):
+    """"get hours and return pay number -114"""
     if hours<= FREE_HOURS:
         return 0
     fee = RATE * (hours - FREE_HOURS)
@@ -15,6 +16,7 @@ def parking_fee_114(hours):
 
 
 def is_valid_code_114(code):
+    """"get string of code and check number of character"""
     if len(code) < MIN_LEN:
         return False
     if len(code) > MAX_LEN:
@@ -22,3 +24,11 @@ def is_valid_code_114(code):
     if " " in code:
         return False
     return True
+
+
+def member_discount_114(visits):
+    """"get number of visit and them show precent of offer"""
+    if visits< 6:
+        return 0
+    return 10
+
